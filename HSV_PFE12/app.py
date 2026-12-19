@@ -13,6 +13,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import duckdb
 import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 import json
 import tempfile
 import warnings
